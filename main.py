@@ -4,8 +4,15 @@ from math import sqrt
 
 
 def isprime(p):
+    if p<2:
+        return False
+    for i in range(2,p):
+        if p%i==0:
+            return False
+        return True
+        
+    
 
-    # votre code ici
 
     pass
 
@@ -13,6 +20,8 @@ def isprime(p):
 
 
 def main():
+    print(isprime(1))
+
 
     # vos appels à la fonction secondaire ici
 
@@ -25,3 +34,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
